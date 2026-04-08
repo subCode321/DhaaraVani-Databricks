@@ -458,12 +458,10 @@ MIT License - See LICENSE file for details
 
 ---
 
-## 👥 Team
 
-Built for Databricks Hackathon 2024
+Built for Databricks Hackathon 2026
 
-**Contact**: [Your Email]  
-**Workspace**: [Your Databricks Workspace URL]  
+
 **Demo**: [https://demoapp-7474654330381979.aws.databricksapps.com/](https://demoapp-7474654330381979.aws.databricksapps.com/)
 
 ---
