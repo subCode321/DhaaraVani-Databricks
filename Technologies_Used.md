@@ -11,7 +11,6 @@ This document outlines the Databricks and Open Source technologies powering Dhaa
 | **Storage** | Volumes | PDF document management |
 | **Serving** | Model Serving | Autoscaling RAG API endpoint |
 | **Lifecycle** | MLflow | Model versioning, tracking, deployment |
-| **Analytics** | Lakeview | Real-time usage dashboards |
 | **UI** | Databricks Apps | User-facing Gradio deployment |
 | **LLM** | Llama 3.1 8B | Legal text generation |
 | **Framework** | LangChain | RAG pipeline orchestration |
