@@ -20,4 +20,3 @@ This document outlines the Databricks and Open Source technologies powering Dhaa
 | **STT** | Web Speech API | Speech-to-Text voice input for accessibility |
 | **ML** | PyTorch/Transformers | Model loading & inference |
 
-*(Note: The TTS/gTTS entry was updated to STT/Web Speech API to reflect your earlier change that the app uses Speech-to-Text instead of Text-to-Speech).*
